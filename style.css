@@ -1,0 +1,3 @@
+/* Copia tutti gli stili dal precedente <style>, più: */
+#bgCanvas { filter: hue-rotate(var(--hue, 120deg)); transition: filter 0.3s; }
+.content { scroll-snap-type: y mandatory; } /* Scroll fluido */
